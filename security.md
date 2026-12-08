@@ -198,7 +198,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Valorant · Updated 2026-12-07 · Shared under the MIT License*
+*Valorant · Updated 2026-12-08 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-08*
